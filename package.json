@@ -14,7 +14,9 @@
     "dev": "magic dev",
     "calls": "calls",
     "tsc": "tsc --noEmit",
-    "check": "npm run tsc"
+    "tsc:test": "tsc --noEmit -p tsconfig.test.json",
+    "lint": "lint",
+    "check": "npm run tsc && npm run tsc:test && npm run lint"
   },
   "main": "src/index.js",
   "types": "types/index.d.ts",
@@ -38,11 +40,11 @@
     "declarative"
   ],
   "dependencies": {
-    "@magic/cases": "0.0.14",
-    "@magic/deep": "0.1.22",
-    "@magic/error": "0.0.24",
-    "@magic/log": "0.1.23",
-    "@magic/types": "0.1.38"
+    "@magic/cases": "0.0.15",
+    "@magic/deep": "0.1.23",
+    "@magic/error": "0.0.25",
+    "@magic/log": "0.1.25",
+    "@magic/types": "0.1.42"
   },
   "devDependencies": {
     "@magic-modules/git-badges": "0.0.12",
@@ -50,10 +52,11 @@
     "@magic-modules/no-spy": "0.0.9",
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
-    "@magic/core": "0.0.159",
-    "@magic/format": "0.0.74",
-    "@magic/test": "0.3.21",
-    "typescript": "6.0.3"
+    "@magic/core": "0.0.161",
+    "@magic/format": "0.0.79",
+    "@magic/lint": "0.0.5",
+    "@magic/test": "0.3.55",
+    "typescript": "npm:@typescript/typescript6"
   },
   "author": "Wizards & Witches",
   "license": "AGPL-3.0",
@@ -62,5 +65,8 @@
       "name": "jascha ehrenreich",
       "github": "jaeh"
     }
-  ]
+  ],
+  "allowScripts": {
+    "@swc/core@1.15.47": true
+  }
 }
