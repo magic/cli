@@ -67,7 +67,9 @@ export const parseArgv = (props = {}) => {
 
   // Parsing loop
   argvCopy.forEach((arg, i) => {
-    if (i <= 1) return
+    if (i <= 1) {
+      return
+    }
 
     if (arg.startsWith('-')) {
       /** @type {string} */
@@ -85,10 +87,14 @@ export const parseArgv = (props = {}) => {
       if (argvArg) {
         lastArg = argvArg
         argv[lastArg] = argv[lastArg] || []
-        if (!pure) argvCopy[i] = lastArg
+        if (!pure) {
+          argvCopy[i] = lastArg
+        }
       }
     } else {
-      if (lastArg) argv[lastArg].push(arg)
+      if (lastArg) {
+        argv[lastArg].push(arg)
+      }
     }
   })
 
@@ -101,7 +107,9 @@ export const parseArgv = (props = {}) => {
       if (!argv[k] || argv[k].length === 0) {
         argv[k] = is.array(v) ? v.map(String) : [String(v)]
         argvRest.push(k)
-        if (!is.array(v)) v = [v]
+        if (!is.array(v)) {
+          v = [v]
+        }
         v.forEach(vv => argvRest.push(String(vv)))
       }
     })
