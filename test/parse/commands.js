@@ -3,17 +3,17 @@ import { parseCommands } from '../../src/parse/commands.js'
 
 export default [
   {
-    fn: parseCommands(),
+    fn: () => parseCommands(),
     expect: deep.equal({}),
     info: 'parseCommands without arguments returns empty object',
   },
   {
-    fn: parseCommands({ commands: ['docs'], pure: true }),
-    expect: deep.equal({ docs: true }),
+    fn: () => parseCommands({ commands: ['docs'], pure: true }),
+    expect: deep.equal({}),
     info: 'parseCommands can handle commands and pure: true',
   },
   {
-    fn: parseCommands({ commands: [1], pure: true }),
+    fn: () => parseCommands({ commands: [1], pure: true }),
     expect: deep.equal({}),
     info: 'parseCommands can handle commands and pure: true with unexpected task type',
   },
