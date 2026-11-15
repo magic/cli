@@ -22,7 +22,6 @@ export const execFile = (p, args = [], options = {}) =>
       opts,
       (err, stdout, stderr) => {
         if (err) {
-          const e = error(err, 'E_EXECFILE_ERR')
           reject(err)
           return
         }
