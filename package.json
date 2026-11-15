@@ -1,8 +1,33 @@
 {
   "name": "@magic/cli",
   "version": "0.0.55",
-  "homepage": "https://magic.github.io/cli",
   "description": "declarative command line interfaces with aliasing, commands and environment sanitization",
+  "keywords": [
+    "cli",
+    "command line interface",
+    "declarative",
+    "magic"
+  ],
+  "homepage": "https://magic.github.io/cli",
+  "license": "AGPL-3.0",
+  "author": "Wizards & Witches",
+  "contributors": [
+    {
+      "name": "jascha ehrenreich",
+      "github": "jaeh"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/magic/cli.git"
+  },
+  "files": [
+    "src",
+    "types"
+  ],
+  "type": "module",
+  "main": "src/index.js",
+  "types": "types/index.d.ts",
   "scripts": {
     "start": "t -p",
     "format": "f -w --exclude docs",
@@ -18,27 +43,6 @@
     "lint": "lint",
     "check": "npm run tsc && npm run tsc:test && npm run lint"
   },
-  "main": "src/index.js",
-  "types": "types/index.d.ts",
-  "type": "module",
-  "files": [
-    "src",
-    "types"
-  ],
-  "engines": {
-    "node": ">=14.15.4"
-  },
-  "engineStrict": true,
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/magic/cli.git"
-  },
-  "keywords": [
-    "magic",
-    "cli",
-    "command line interface",
-    "declarative"
-  ],
   "dependencies": {
     "@magic/cases": "0.0.15",
     "@magic/deep": "0.1.23",
@@ -58,14 +62,10 @@
     "@magic/test": "0.3.55",
     "typescript": "npm:@typescript/typescript6"
   },
-  "author": "Wizards & Witches",
-  "license": "AGPL-3.0",
-  "contributors": [
-    {
-      "name": "jascha ehrenreich",
-      "github": "jaeh"
-    }
-  ],
+  "engines": {
+    "node": ">=14.15.4"
+  },
+  "engineStrict": true,
   "allowScripts": {
     "@swc/core@1.15.47": true
   }
