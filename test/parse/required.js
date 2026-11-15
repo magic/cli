@@ -1,4 +1,4 @@
-import { is, tryCatch } from '@magic/test'
+import { tryCatch } from '@magic/test'
 import { parseRequired } from '../../src/parse/required.js'
 
 export default [
