@@ -46,8 +46,8 @@
   "dependencies": {
     "@magic/cases": "0.0.15",
     "@magic/deep": "0.1.23",
-    "@magic/error": "0.0.25",
-    "@magic/log": "0.1.25",
+    "@magic/error": "0.0.26",
+    "@magic/log": "0.1.26",
     "@magic/types": "0.1.42"
   },
   "devDependencies": {
