@@ -17,24 +17,9 @@ ecmascript modules only. no commonjs support.
 [html-docs](https://magic.github.io/cli/)
 
 [![NPM version][npm-image]][npm-url]
-[![Linux Build Status][travis-image]][travis-url]
-[![Windows Build Status][appveyor-image]][appveyor-url]
-[![Coverage Status][coveralls-image]][coveralls-url]
-[![Greenkeeper badge][greenkeeper-image]][greenkeeper-url]
-[![Known Vulnerabilities][snyk-image]][snyk-url]
 
 [npm-image]: https://img.shields.io/npm/v/@magic/cli.svg
 [npm-url]: https://www.npmjs.com/package/@magic/cli
-[travis-image]: https://img.shields.io/travis/com/magic/cli.svg?branch=master
-[travis-url]: https://travis-ci.com/magic/cli
-[appveyor-image]: https://img.shields.io/appveyor/ci/magic/cli/master.svg
-[appveyor-url]: https://ci.appveyor.com/project/magic/cli/branch/master
-[coveralls-image]: https://coveralls.io/repos/github/magic/cli/badge.svg
-[coveralls-url]: https://coveralls.io/github/magic/cli
-[greenkeeper-image]: https://badges.greenkeeper.io/magic/cli.svg
-[greenkeeper-url]: https://badges.greenkeeper.io/magic/cli.svg
-[snyk-image]: https://snyk.io/test/github/magic/cli/badge.svg
-[snyk-url]: https://snyk.io/test/github/magic/cli
 
 - [dependencies](#dependencies)
 - [install](#install)
