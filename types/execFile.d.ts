@@ -6,4 +6,4 @@ export function execFile(
 export type CLIExecFileOptions = child_process.ExecFileOptions & {
   stderrToStdout?: boolean
 }
-import child_process from 'child_process'
+import child_process from 'node:child_process'

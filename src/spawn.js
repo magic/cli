@@ -1,13 +1,13 @@
-import child_process from 'child_process'
+import child_process from 'node:child_process'
 
-/** @typedef {import('child_process').SpawnOptions} CLISpawnOptions*/
+/** @typedef {import('node:child_process').SpawnOptions} CLISpawnOptions*/
 
 /**
  * Spawns a new process.
  * @param {string} cmd - Command to run.
  * @param {string[]} [args=[]] - Arguments for the command.
  * @param {CLISpawnOptions} [options={}] - Spawn options.
- * @returns {import('child_process').ChildProcess} The spawned process.
+ * @returns {import('node:child_process').ChildProcess} The spawned process.
  */
 export const spawn = (cmd, args = [], options = {}) => {
   /** @type {CLISpawnOptions} */
