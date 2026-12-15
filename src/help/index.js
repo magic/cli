@@ -1,8 +1,8 @@
 import log from '@magic/log'
 import is from '@magic/types'
 
-import { envToHelp } from './envToHelp.js'
 import { argToHelp } from './argToHelp.js'
+import { envToHelp } from './envToHelp.js'
 
 /**
  * @typedef {object} ParsedCLI

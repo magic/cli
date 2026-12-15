@@ -1,12 +1,11 @@
 import log from '@magic/log'
 
-import { maybeHelp } from './help/index.js'
-import { parse } from './parse/index.js'
-
 import { exec as execute } from './exec.js'
 import { execFile as executeFile } from './execFile.js'
-import { spawn as spawner } from './spawn.js'
+import { maybeHelp } from './help/index.js'
+import { parse } from './parse/index.js'
 import { prompt as promptUser } from './prompt.js'
+import { spawn as spawner } from './spawn.js'
 
 /**
  * @typedef {object} ParseProps

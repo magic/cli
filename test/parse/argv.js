@@ -1,4 +1,5 @@
 import { is } from '@magic/test'
+
 import { parseArgv } from '../../src/parse/argv.js'
 
 export default [

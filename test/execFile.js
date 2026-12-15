@@ -1,4 +1,5 @@
 import { is, tryCatch } from '@magic/test'
+
 import { execFile } from '../src/execFile.js'
 
 export default [

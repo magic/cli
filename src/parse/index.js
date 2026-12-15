@@ -1,8 +1,8 @@
-import { parseEnv } from './env.js'
 import { parseArgv } from './argv.js'
-import { parseCommands } from './commands.js'
-import { parseRequired } from './required.js'
 import { clean } from './clean.js'
+import { parseCommands } from './commands.js'
+import { parseEnv } from './env.js'
+import { parseRequired } from './required.js'
 
 /**
  * Parses CLI arguments, commands, environment variables, and required options.

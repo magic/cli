@@ -1,7 +1,7 @@
 import log from '@magic/log'
+import is from '@magic/types'
 
 import { findLongestString } from './findLongestString.js'
-import is from '@magic/types'
 
 /**
  * Converts an array of environment variable definitions into formatted help text.

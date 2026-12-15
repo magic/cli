@@ -1,6 +1,6 @@
-import is from '@magic/types'
-import log from '@magic/log'
 import error from '@magic/error'
+import log from '@magic/log'
+import is from '@magic/types'
 
 import { findLongestString } from './findLongestString.js'
 

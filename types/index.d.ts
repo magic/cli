@@ -50,7 +50,7 @@ export type ParsedCLI = {
 export type CLIExecFileOptions = import('./execFile.js').CLIExecFileOptions
 export type CLIExecOptions = import('./exec.js').CLIExecOptions
 export type CLISpawnOptions = typeof import('./spawn.js')
-import { spawn as spawner } from './spawn.js'
 import { exec as execute } from './exec.js'
-import { prompt as promptUser } from './prompt.js'
 import { execFile as executeFile } from './execFile.js'
+import { prompt as promptUser } from './prompt.js'
+import { spawn as spawner } from './spawn.js'

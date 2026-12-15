@@ -1,4 +1,5 @@
 import { deep } from '@magic/test'
+
 import { parseCommands } from '../../src/parse/commands.js'
 
 export default [

@@ -1,5 +1,6 @@
-import is from '@magic/types'
 import readline from 'node:readline'
+
+import is from '@magic/types'
 /**
  * Prompts the user for input or confirmation.
  * @param {string|string[]} [msg=''] - Message to display in the prompt.
