@@ -44,11 +44,11 @@
     "check": "npm run tsc && npm run tsc:test && npm run lint"
   },
   "dependencies": {
-    "@magic/cases": "0.0.15",
-    "@magic/deep": "0.1.23",
-    "@magic/error": "0.0.26",
-    "@magic/log": "0.1.26",
-    "@magic/types": "0.1.42"
+    "@magic/cases": "0.0.16",
+    "@magic/deep": "0.1.24",
+    "@magic/error": "0.0.27",
+    "@magic/log": "0.1.27",
+    "@magic/types": "0.1.43"
   },
   "devDependencies": {
     "@magic-modules/git-badges": "0.0.12",
@@ -56,11 +56,11 @@
     "@magic-modules/no-spy": "0.0.9",
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
-    "@magic/core": "0.0.161",
-    "@magic/format": "0.0.79",
-    "@magic/lint": "0.0.5",
-    "@magic/test": "0.3.57",
-    "@types/node": "26.6.6",
+    "@magic/core": "0.0.166",
+    "@magic/format": "0.0.86",
+    "@magic/lint": "0.0.9",
+    "@magic/test": "0.3.66",
+    "@types/node": "26.6.12",
     "typescript": "npm:@typescript/typescript6"
   },
   "engines": {
@@ -68,6 +68,6 @@
   },
   "engineStrict": true,
   "allowScripts": {
-    "@swc/core@1.15.47": true
+    "@swc/core@1.16.22": true
   }
 }
