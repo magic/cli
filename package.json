@@ -1,6 +1,6 @@
 {
   "name": "@magic/cli",
-  "version": "0.0.56",
+  "version": "0.0.57",
   "description": "declarative command line interfaces with aliasing, commands and environment sanitization",
   "keywords": [
     "cli",
