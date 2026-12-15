@@ -583,6 +583,10 @@ update dependencies
 - add @magic/lint and tsc, fix issues
 - update dependencies
 
-##### 0.0.57 - unreleased
+##### 0.0.57
+
+- update dependencies
+
+##### 0.0.58 - unreleased
 
 - ...
