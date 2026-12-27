@@ -41,13 +41,24 @@ export const parseArgv = (props = {}) => {
 
   const argvCopy = process.argv.slice()
 
+  /**
+   * @param {string} k
+   * @returns {boolean}
+   */
+  const isKnownOption = k =>
+    options.some(option => (is.array(option) ? option.includes(k) : option === k))
+
   // Handle prepend args first
   if (prepend) {
     if (is.array(prepend)) {
       argvCopy.splice(2, 0, ...prepend.map(String))
     } else {
       Object.entries(prepend).forEach(([k, v]) => {
-        argv[k] = is.array(v) ? v.map(String) : [String(v)]
+        // known options are collected by the parsing loop below, pre-seeding
+        // argv here would count their values twice
+        if (!isKnownOption(k)) {
+          argv[k] = is.array(v) ? v.map(String) : [String(v)]
+        }
         argvCopy.splice(2, 0, k, ...(is.array(v) ? v.map(String) : [String(v)]))
       })
     }
@@ -59,7 +70,9 @@ export const parseArgv = (props = {}) => {
       argvCopy.push(...append.map(String))
     } else {
       Object.entries(append).forEach(([k, v]) => {
-        argv[k] = is.array(v) ? v.map(String) : [String(v)]
+        if (!isKnownOption(k)) {
+          argv[k] = is.array(v) ? v.map(String) : [String(v)]
+        }
         argvCopy.push(k, ...(is.array(v) ? v.map(String) : [String(v)]))
       })
     }
