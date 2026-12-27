@@ -1,4 +1,4 @@
-import { deep } from '@magic/test'
+import deep from '@magic/deep'
 
 import { clean } from '../../src/parse/clean.js'
 
